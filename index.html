@@ -123,7 +123,7 @@ h2{font-size:clamp(32px,4.6vw,52px);margin-bottom:14px}
       </div>
       <div class="vitals">
         <div class="vital"><b data-count="60">0</b><span>hrs/week of manual work automated</span></div>
-        <div class="vital"><b data-count="16">0</b><span>projects shipped or in progress</span></div>
+        <div class="vital"><b data-count="15" data-suf="+">0</b><span>projects shipped or in progress</span></div>
         <div class="vital"><b data-count="0.967" data-dec="3">0</b><span>AUC on epilepsy prediction</span></div>
         <div class="vital"><b data-count="2">0</b><span>papers &amp; posters presented</span></div>
       </div>
@@ -614,7 +614,7 @@ function type(){const w=roles[ri];$('#typed').textContent=w.slice(0,ci);if(!del&
 if(reduce)$('#typed').textContent=roles[0];else type();
 
 /* ---------- COUNT UP ---------- */
-const counter=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;counter.unobserve(e.target);const el=e.target,to=+el.dataset.count,dec=+(el.dataset.dec||0),t0=performance.now(),dur=reduce?0:1400;(function f(t){const k=dur?Math.min(1,(t-t0)/dur):1,v=to*(1-Math.pow(1-k,3));el.textContent=(dec?v.toFixed(dec):Math.round(v))+'';if(k<1)requestAnimationFrame(f)})(t0)}),{threshold:.5});
+const counter=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;counter.unobserve(e.target);const el=e.target,to=+el.dataset.count,dec=+(el.dataset.dec||0),t0=performance.now(),dur=reduce?0:1400;(function f(t){const k=dur?Math.min(1,(t-t0)/dur):1,v=to*(1-Math.pow(1-k,3));el.textContent=(dec?v.toFixed(dec):Math.round(v))+(k===1?(el.dataset.suf||''):'');if(k<1)requestAnimationFrame(f)})(t0)}),{threshold:.5});
 $$('[data-count]').forEach(el=>counter.observe(el));
 
 /* ---------- HELIX ---------- */
