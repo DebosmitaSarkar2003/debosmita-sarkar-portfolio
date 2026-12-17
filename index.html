@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Debosmita Sarkar</title>
-<meta name="claude:search" content="An interactive personal portfolio for a health informatics and data science graduate, with a spinning DNA helix hero, a heartbeat scroll bar, filterable project cards, an animated data pipeline and a hidden command-line terminal. It reads like a lab monitor crossed with a developer's console, in deep violet with mint accents. Also known as a resume site, developer portfolio or personal homepage.">
+<meta name="claude:search" content="An interactive personal portfolio for a health informatics and data science graduate, with a spinning DNA helix hero, a heartbeat scroll bar, filterable project cards, an animated data pipeline a hidden command-line terminal, a job-description fit checker and a small lab-records triage game. It reads like a lab monitor crossed with a developer's console, in deep violet with mint accents. Also known as a resume site, developer portfolio or personal homepage.">
 <meta name="description" content="Debosmita Sarkar — Health informatics, data science and ML. MS Health Informatics, DePaul University.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
@@ -90,8 +90,8 @@ h2{font-size:clamp(32px,4.6vw,52px);margin-bottom:14px}
 .hero p.sub{color:var(--ink2);max-width:560px;margin:0 0 28px;font-size:17px}
 .ctas{display:flex;gap:10px;flex-wrap:wrap}
 .vitals{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:38px;max-width:620px}
-.vital{border:1px solid var(--line);border-radius:14px;padding:12px 14px;background:color-mix(in srgb,var(--card) 70%,transparent)}
-.vital b{display:block;font:800 clamp(24px,3vw,32px) Syne,sans-serif;color:var(--ink)}
+.vital{overflow:hidden;border:1px solid var(--line);border-radius:14px;padding:12px 14px;background:color-mix(in srgb,var(--card) 70%,transparent)}
+.vital b{display:block;font:700 clamp(20px,2.1vw,26px) "Space Mono",monospace;color:var(--ink);white-space:nowrap;letter-spacing:-.02em}
 .vital span{font:12px "Space Mono",monospace;color:var(--ink3)}
 .stage{position:relative;aspect-ratio:1/1;width:100%;max-width:520px;justify-self:center}
 .stage canvas{position:absolute;inset:-8% 0;width:100%;height:116%}
@@ -100,7 +100,7 @@ h2{font-size:clamp(32px,4.6vw,52px);margin-bottom:14px}
 .portrait img{width:100%;height:100%;object-fit:cover;display:block}
 .tag{position:absolute;font:12px "Space Mono",monospace;background:var(--card);border:1px solid var(--line2);padding:6px 10px;border-radius:10px;box-shadow:var(--shadow);white-space:nowrap;animation:float 5s ease-in-out infinite}
 .tag b{color:var(--mint)}
-.t1{top:8%;left:0}.t2{top:20%;right:-2%;animation-delay:-1.5s}.t3{bottom:10%;left:4%;animation-delay:-3s}.t4{bottom:4%;right:6%;animation-delay:-2s}
+.t1{top:8%;left:0}.t2{top:20%;right:0;animation-delay:-1.5s}.t3{bottom:10%;left:4%;animation-delay:-3s}.t4{bottom:4%;right:6%;animation-delay:-2s}
 @keyframes float{50%{transform:translateY(-10px)}}
 .hint{font:12px "Space Mono",monospace;color:var(--ink3);margin-top:14px}
 .hint .tp{display:none}@media(hover:none){.hint .kb{display:none}.hint .tp{display:inline}}
@@ -115,7 +115,7 @@ h2{font-size:clamp(32px,4.6vw,52px);margin-bottom:14px}
       <div class="badge"><span class="dot"></span><span>Open to full-time roles · Chicago · Open to relocate</span></div>
       <h1>Debosmita Sarkar</h1>
       <div class="typer" aria-live="polite"><span id="typed"></span><span class="car"></span></div>
-      <p class="sub">I build clinical data pipelines, machine-learning and generative-AI solutions, and workflow automation for healthcare and life sciences — from FHIR-based lab data and explainable risk models to LLM/RAG applications and scheduling systems in GMP manufacturing, deployed on Azure and AWS with Docker and CI/CD.</p><p class="sub" style="margin-top:-14px;font-size:15px;color:var(--ink3)">MS Health Informatics · DePaul University · November 2026</p>
+      <p class="sub">I build clinical data pipelines, machine-learning and generative-AI solutions, and workflow automation for healthcare and life sciences — from FHIR-based lab data and explainable risk models and medical computer vision to LLM/RAG applications and scheduling systems in GMP manufacturing, deployed on Azure and AWS with Docker and CI/CD.</p><p class="sub" style="margin-top:-14px;font-size:15px;color:var(--ink3)">MS Health Informatics · DePaul University · November 2026</p>
       <div class="ctas">
         <a class="btn solid" href="#projects">See my work ↓</a>
         <a class="btn" href="https://github.com/DebosmitaSarkar2003" target="_blank" rel="noopener">GitHub ↗</a>
@@ -123,11 +123,11 @@ h2{font-size:clamp(32px,4.6vw,52px);margin-bottom:14px}
       </div>
       <div class="vitals">
         <div class="vital"><b data-count="60">0</b><span>hrs/week of manual work automated</span></div>
-        <div class="vital"><b data-count="13">0</b><span>projects shipped or in progress</span></div>
+        <div class="vital"><b data-count="16">0</b><span>projects shipped or in progress</span></div>
         <div class="vital"><b data-count="0.967" data-dec="3">0</b><span>AUC on epilepsy prediction</span></div>
         <div class="vital"><b data-count="2">0</b><span>papers &amp; posters presented</span></div>
       </div>
-      <div class="hint"><span class="kb">psst — press <kbd>`</kbd> for a terminal, and there are 6 secrets hidden on this page.</span><span class="tp">psst — tap <kbd>&gt;_</kbd> up top for a terminal, and find the 6 hidden secrets.</span></div>
+      <div class="hint"><span class="kb">psst — press <kbd>`</kbd> for a terminal, and there are 8 secrets hidden on this page.</span><span class="tp">psst — tap <kbd>&gt;_</kbd> up top for a terminal, and find the 8 hidden secrets.</span></div>
     </div>
     <div class="stage" id="stage">
       <canvas id="helix" aria-hidden="true"></canvas>
@@ -200,6 +200,30 @@ h2{font-size:clamp(32px,4.6vw,52px);margin-bottom:14px}
 .arr{flex:none;width:28px;height:2px;position:relative;background:repeating-linear-gradient(90deg,var(--line2) 0 4px,transparent 4px 8px)}
 .arr::after{content:"";position:absolute;top:-3px;left:0;width:8px;height:8px;border-radius:50%;background:var(--mint);box-shadow:0 0 6px var(--mint);animation:flow 1.4s linear infinite;animation-delay:var(--d)}
 @keyframes flow{to{left:calc(100% - 8px)}}
+@keyframes flowv{to{top:calc(100% - 8px)}}
+/* fun blocks for people-facing roles */
+.fun{margin:18px 0 14px;padding:14px;border:1px dashed var(--line2);border-radius:14px}
+.funhd{font:700 12px "Space Mono",monospace;color:var(--mint);margin-bottom:10px}
+.flips{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;perspective:900px}
+.flip{position:relative;min-height:128px;border:0;padding:0;background:none;cursor:pointer;color:var(--ink);font:inherit;transform-style:preserve-3d;transition:transform .6s cubic-bezier(.3,1.3,.5,1)}
+.flip.on{transform:rotateY(180deg)}
+.flip>span{position:absolute;inset:0;border:1px solid var(--line2);border-radius:12px;background:var(--bg2);backface-visibility:hidden;-webkit-backface-visibility:hidden;display:grid;place-content:center;padding:10px;text-align:center}
+.flip .fr{gap:6px;font:700 14px system-ui,sans-serif}.flip .fr i{font-style:normal;font-size:30px}
+.flip .bk{transform:rotateY(180deg);font-size:13px;line-height:1.4;color:var(--ink2);border-color:var(--mint)}
+.quiz{display:grid;gap:10px}.qq{font:700 17px system-ui,sans-serif;color:var(--ink)}
+.qopts{display:flex;gap:8px;flex-wrap:wrap}.qopts button{min-height:44px;padding:8px 16px;border-radius:12px;border:1px solid var(--line2);background:var(--bg2);color:var(--ink);font:15px system-ui,sans-serif;cursor:pointer}
+.qopts button:hover{border-color:var(--vio)}.qopts .right{border-color:var(--mint);background:color-mix(in srgb,var(--mint) 20%,var(--bg2))}.qopts .wrong{border-color:var(--coral);background:color-mix(in srgb,var(--coral) 18%,var(--bg2))}
+.qfoot{display:flex;align-items:center;gap:12px;flex-wrap:wrap;font-size:14px;color:var(--ink2)}.qstars{font-size:18px;letter-spacing:2px}
+.rally{display:grid;gap:12px}.crowd{display:flex;flex-wrap:wrap;gap:5px;min-height:60px;align-content:flex-start}
+.vol{width:18px;height:22px;position:relative;opacity:0;transform:translateY(8px) scale(.6);transition:all .35s cubic-bezier(.3,1.6,.5,1)}
+.vol.in{opacity:1;transform:none}
+.vol::before{content:"";position:absolute;left:5px;top:0;width:8px;height:8px;border-radius:50%;background:currentColor}
+.vol::after{content:"";position:absolute;left:2px;top:10px;width:14px;height:11px;border-radius:7px 7px 3px 3px;background:currentColor}
+.rcount{font:700 28px "Space Mono",monospace;color:var(--ink)}.rcount small{font:13px system-ui,sans-serif;color:var(--ink3);margin-left:6px}
+.trophy{font-size:15px;color:var(--ink2);opacity:0;transition:opacity .5s}.trophy.in{opacity:1}
+@media(max-width:700px){.flips{grid-template-columns:repeat(2,minmax(0,1fr))}.flip{min-height:150px}.flip .bk{font-size:12.5px}}
+
+@media(max-width:600px){.pipe{flex-direction:column;align-items:stretch;gap:6px;padding:12px}.step{grid-template-columns:auto 1fr;align-items:baseline;gap:8px}.step span{white-space:normal}.arr{width:2px;height:18px;margin-left:22px;background:repeating-linear-gradient(180deg,var(--line2) 0 4px,transparent 4px 8px)}.arr::after{left:-3px;top:0;animation-name:flowv}}
 @media(max-width:700px){.job summary{grid-template-columns:minmax(0,1fr) auto}.when{grid-column:1/-1}.jobbody{padding:0 18px 18px}}
 </style>
 <section class="band" id="work">
@@ -257,6 +281,15 @@ h2{font-size:clamp(32px,4.6vw,52px);margin-bottom:14px}
     <div class="grid" id="grid"></div>
   </div>
 </section>
+<div class="modal" id="gModal" role="dialog" aria-modal="true" aria-labelledby="gTitle"><div class="sheet game">
+  <button class="btn x" id="gClose" aria-label="Close">✕</button>
+  <span class="stat">Lab triage · 30 seconds</span>
+  <h3 id="gTitle">Reject the bad records</h3>
+  <p class="ghelp">Tap records that are <b>invalid</b> — missing value, missing unit, impossible or negative value, unknown LOINC code. Leave valid ones alone (high or low results are still valid!).</p>
+  <div class="ghud mono"><span>Score <b id="gScore">0</b></span><span>Time <b id="gTime">30</b>s</span><span>Caught <b id="gCaught">0</b></span><span>Missed <b id="gMissed">0</b></span></div>
+  <div class="gboard" id="gBoard"></div>
+  <div class="gend" id="gEnd"><button class="btn solid" id="gStart">Start</button></div>
+</div></div>
 <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="mTitle"><div class="sheet" id="sheet"></div></div>
 
 <!-- ===== SKILLS ===== -->
@@ -275,6 +308,24 @@ h2{font-size:clamp(32px,4.6vw,52px);margin-bottom:14px}
 .used-panel p{color:var(--ink2);margin:0 0 12px;font-size:15px}
 .used-panel a{display:block;padding:10px 12px;border-radius:10px;border:1px solid var(--line);margin-bottom:8px;text-decoration:none;font-size:15px}
 .used-panel a:hover{border-color:var(--mint)}
+.fit{margin-top:44px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;background:var(--card);border:1px solid var(--line2);border-radius:22px;padding:clamp(18px,3vw,30px);box-shadow:var(--shadow)}
+.fit h3{font-size:clamp(22px,2.6vw,30px);margin-bottom:8px}.fit p{color:var(--ink2);margin:0 0 14px;font-size:15px}
+.fit textarea{min-height:170px;font:16px system-ui,sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:12px 14px;width:100%;resize:vertical}
+.fitbtns{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.fitout{display:grid;grid-template-columns:130px minmax(0,1fr);gap:20px;align-items:start}
+.ringwrap{position:relative;width:130px;height:130px}.ring{width:100%;height:100%;transform:rotate(-90deg)}
+.rbg{fill:none;stroke:var(--line);stroke-width:10}.rfg{fill:none;stroke:var(--mint);stroke-width:10;stroke-linecap:round;stroke-dasharray:327;stroke-dashoffset:327;transition:stroke-dashoffset 1.2s cubic-bezier(.2,.8,.2,1)}
+.rnum{position:absolute;inset:0;display:grid;place-content:center;text-align:center}.rnum b{font:700 28px "Space Mono",monospace}.rnum span{font:12px "Space Mono",monospace;color:var(--ink3)}
+.muted{color:var(--ink3)!important}
+.verdict{font:800 22px Syne,sans-serif;margin:4px 0 6px}
+.fitlbl{font:700 12px "Space Mono",monospace;color:var(--ink3);margin:12px 0 6px}
+.mchips{display:flex;flex-wrap:wrap;gap:6px}.mchips span{font:12px "Space Mono",monospace;border:1px solid var(--mint);color:var(--ink);border-radius:8px;padding:3px 8px}
+.mchips.gap span{border-color:var(--line2);color:var(--ink2)}
+.proof{display:grid;gap:6px}.proof button{text-align:left;min-height:40px;padding:8px 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:14px system-ui,sans-serif;cursor:pointer}.proof button:hover{border-color:var(--vio)}
+.proof small{color:var(--mint);font-family:"Space Mono",monospace}
+@media(max-width:900px){.fit{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:480px){.fitout{grid-template-columns:minmax(0,1fr)}.ringwrap{margin:0 auto}}
 @media(max-width:820px){.skillwrap{grid-template-columns:minmax(0,1fr)}.used-panel{position:static}}
 </style>
 <section class="band" id="skills">
@@ -288,6 +339,21 @@ h2{font-size:clamp(32px,4.6vw,52px);margin-bottom:14px}
         <h3>Pick a tool →</h3>
         <p>I'll show you the projects and roles where it shows up.</p>
       </aside>
+    </div>
+  
+    <div class="fit reveal" id="fit">
+      <div>
+        <div class="kicker">for recruiters</div>
+        <h3>Check the fit in five seconds</h3>
+        <p>Paste a job description. It's matched against my skills and the projects that back them up — entirely in your browser, nothing is sent anywhere.</p>
+        <label class="sr" for="jd">Job description</label>
+        <textarea id="jd" placeholder="Paste a job description here…"></textarea>
+        <div class="fitbtns"><button class="btn solid" id="fitGo">Check the fit</button><button class="btn" id="fitSample">Try a sample</button></div>
+      </div>
+      <div class="fitout" id="fitOut" aria-live="polite">
+        <div class="ringwrap"><svg viewBox="0 0 120 120" class="ring"><circle cx="60" cy="60" r="52" class="rbg"/><circle cx="60" cy="60" r="52" class="rfg" id="ringFg"/></svg><div class="rnum"><b id="fitPct">–</b><span>match</span></div></div>
+        <div id="fitBody"><p class="muted">Your result will show here: the matching skills, the projects that prove them, and anything I'd still be learning.</p></div>
+      </div>
     </div>
   </div>
 </section>
@@ -326,6 +392,19 @@ h2{font-size:clamp(32px,4.6vw,52px);margin-bottom:14px}
 <!-- ===== BEYOND THE CODE ===== -->
 <style>
 .bgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.hs{font-size:12px;color:var(--ink3);margin-left:8px}
+.game{max-width:720px}.ghelp{color:var(--ink2);font-size:15px;margin:0 0 12px}
+.ghud{display:flex;gap:16px;flex-wrap:wrap;font-size:13px;color:var(--ink3);margin-bottom:12px}.ghud b{color:var(--ink)}
+.gboard{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;min-height:250px}
+.slot{min-height:76px;border:1px dashed var(--line);border-radius:12px;position:relative}
+.rec{position:absolute;inset:0;border:1px solid var(--line2);background:var(--bg2);border-radius:12px;padding:8px 10px;cursor:pointer;text-align:left;color:var(--ink);font:13px "Space Mono",monospace;display:grid;align-content:center;gap:2px;animation:pop .2s}
+.rec b{font-family:system-ui,sans-serif;font-size:14px}.rec small{color:var(--ink3);font-size:11px}
+.rec .life{position:absolute;left:8px;right:8px;bottom:5px;height:2px;background:var(--mint);transform-origin:left;animation:life linear forwards}
+@keyframes life{to{transform:scaleX(0)}}
+.rec.ok{border-color:var(--mint);background:color-mix(in srgb,var(--mint) 18%,var(--bg2))}.rec.bad{border-color:var(--coral);background:color-mix(in srgb,var(--coral) 18%,var(--bg2))}
+.gend{display:grid;place-items:center;gap:8px;margin-top:14px;text-align:center}.gend p{margin:0;color:var(--ink2)}
+@media(max-width:520px){.gboard{gap:6px;min-height:0}.slot{min-height:70px}.rec{font-size:11px;padding:6px 7px}.rec b{font-size:12px}.rec small{font-size:10px}}
+.snow{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:45}
 .bcard{border:1px solid var(--line);border-radius:20px;padding:22px;background:var(--card);transition:transform .3s}
 .bcard:hover{transform:translateY(-6px) rotate(.6deg)}
 .bcard .big{font-size:40px;display:inline-block}
@@ -344,6 +423,7 @@ body.dancing .card:nth-child(2n),body.dancing .skb:nth-child(2n){animation-delay
       <div class="bcard reveal"><span class="big">💃</span><h3>Kathak</h3><p>Final-year degree with distinction in one of India's classical dance forms. Footwork that's basically rhythm-as-algorithm.</p><button class="btn" id="danceBtn">Make the page dance</button></div>
       <div class="bcard reveal"><span class="big">🥁</span><h3>Bhangra</h3><p>High-energy Punjabi folk dance — my favourite way to stay connected to home and to a team.</p></div>
       <div class="bcard reveal"><span class="big">🧪</span><h3>STEM tutoring</h3><p>Site Coordinator for DePaul's after-school program, tutoring Chicago kids in science and math.</p></div>
+      <div class="bcard reveal"><span class="big">🧪</span><h3>Lab triage</h3><p>A 30-second game based on my FHIR pipeline: reject the bad lab records before they reach the database.</p><button class="btn" id="playBtn">Play</button> <span class="hs mono" id="hs"></span></div>
       <div class="bcard reveal"><span class="big">✊</span><h3>Women in STEM</h3><p>Two years leading SRMIST's Women Empowerment Club and 50+ volunteers through workshops and campaigns.</p></div>
     </div>
   </div>
@@ -431,9 +511,9 @@ footer{text-align:center;padding:28px 16px 90px;color:var(--ink3);font:13px "Spa
   <div class="tout" id="tout"></div>
   <div class="tin"><span>➜ ~</span><input id="tin" autocomplete="off" spellcheck="false" aria-label="Terminal command"></div>
 </div>
-<button class="secrets" id="secrets" title="Secrets found">🔍 <span class="sl">secrets </span><b id="secN">0</b>/6</button>
+<button class="secrets" id="secrets" title="Secrets found">🔍 <span class="sl">secrets </span><b id="secN">0</b>/8</button>
 <div class="toast" id="toast"></div>
-<canvas id="confetti"></canvas>
+<canvas id="confetti"></canvas><canvas id="snow" class="snow" aria-hidden="true"></canvas>
 <div class="cur" id="cur"></div><div class="cur2" id="cur2"></div>
 
 <script>
@@ -446,23 +526,26 @@ const store={get(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v)
 /* ---------- DATA ---------- */
 const GH='https://github.com/DebosmitaSarkar2003/';
 const jobs=[
- {when:'Jun – Sep 2026',role:'ABI Data Automation Intern',org:'Zoetis · Lincoln, NE · On-site',impact:'~60 hrs/wk saved',pipe:true,pts:['Designed and delivered an end-to-end order-to-schedule automation platform for a GMP-regulated manufacturing operation.','Built a validated order-intake application with dependent field logic, role-based views and exception handling for priority orders.','Implemented event-driven workflow orchestration with multi-stage approval routing and status-change triggers.','Developed a Python constraint-based scheduling engine, deployed as serverless cloud functions, modelling equipment capacity, shift windows and cleaning-cycle constraints.','Delivered operational dashboards for schedule visibility, removing roughly 60 hours of manual scheduling work per week.']},
- {when:'Jan 2026 – Now',role:'Graduate Ambassador',org:'DePaul · Jarvis College of Computing & Digital Media',pts:['First point of contact for prospective MS students; mentor on the Health Informatics curriculum.','Analyze and visualize inquiry, registration, event-attendance and survey data with SQL, Python and Power BI/Tableau.']},
- {when:'Apr 2025 – Now',role:'Site Coordinator',org:'DePaul · Division of Mission & Ministry',pts:['Run after-school STEM tutoring for underserved Chicago youth and track tutoring attendance data.','Lead and schedule a team of student tutors.']},
- {when:'Jun – Dec 2024',role:'Full Stack Engineer',org:'Taavie · E-commerce · Remote',pts:['Built an AI-driven e-commerce platform with ML recommendations using React, Node.js/Express, FastAPI and Django/Flask.','Built KPI dashboards and tuned full-stack performance for scale.']},
- {when:'Jan – Jun 2024',role:'Research Assistant',org:'SRM Institute of Science & Technology',pts:['Researched anti-cancer peptide prediction, leading to the ICICCT 2024 paper with my co-author and professor.']},
- {when:'Sep 2022 – Aug 2024',role:'Convenor, Women Empowerment Club',org:'SRMIST · Chennai',pts:['Led gender-equity workshops and events for two years and directed 50+ volunteers.','Received the Convenor Award twice.']},
- {when:'May – Dec 2023',role:'Software Developer Intern',org:'Steel Authority of India Ltd (SAIL) · Ranchi',pts:['Built a BERT-based NLP review summarization system.','Developed a context-aware conversational chatbot.']}
+ {when:'Jun – Sep 2026',role:'ABI Data Automation Intern',org:'Zoetis · Lincoln, NE · On-site',impact:'~60 hrs/wk saved',flow:[['Data layer','system of record'],['Order intake','validated forms'],['Orchestration','event-driven'],['Scheduler','Python · serverless'],['Analytics','dashboards']],pts:['Designed and delivered an end-to-end order-to-schedule automation platform for a GMP-regulated manufacturing operation.','Built a validated order-intake application with dependent field logic, role-based views and exception handling for priority orders.','Implemented event-driven workflow orchestration with multi-stage approval routing and status-change triggers.','Developed a Python constraint-based scheduling engine, deployed as serverless cloud functions, modelling equipment capacity, shift windows and cleaning-cycle constraints.','Delivered operational dashboards for schedule visibility, removing roughly 60 hours of manual scheduling work per week.']},
+ {when:'Jan 2026 – Now',role:'Graduate Ambassador',fun:'ambassador',org:'DePaul · Jarvis College of Computing & Digital Media',pts:['First point of contact for prospective MS students; mentor on the Health Informatics curriculum.','Analyze and visualize inquiry, registration, event-attendance and survey data with SQL, Python and Power BI/Tableau.']},
+ {when:'Apr 2025 – Now',role:'Site Coordinator',fun:'tutor',org:'DePaul · Division of Mission & Ministry',pts:['Run after-school STEM tutoring for underserved Chicago youth and track tutoring attendance data.','Lead and schedule a team of student tutors.']},
+ {when:'Jun – Dec 2024',role:'Full Stack Engineer',flow:[['Frontend','React'],['Backend APIs','Python · Node · .NET'],['ML engine','recommendations'],['Analytics','KPI dashboards'],['Ship','Agile · PR reviews']],org:'Taavie · E-commerce · Remote',pts:['Built an AI-driven e-commerce platform with ML recommendations using React, Node.js/Express, FastAPI, Django/Flask and C#/.NET.','Built KPI dashboards and tuned full-stack performance for scale.']},
+ {when:'Jan – Jun 2024',role:'Research Assistant',flow:[['Peptide data','ACP740'],['Features','binary profile · AAindex'],['Selection','mRMR / NAO'],['Model','6-layer MLP · 88.33%'],['Publish','ICICCT 2024']],org:'SRM Institute of Science & Technology',pts:['Researched anti-cancer peptide prediction, leading to the ICICCT 2024 paper with my co-author and professor.']},
+ {when:'Sep 2022 – Aug 2024',role:'Convenor, Women Empowerment Club',fun:'convenor',org:'SRMIST · Chennai',pts:['Led gender-equity workshops and events for two years and directed 50+ volunteers.','Received the Convenor Award twice.']},
+ {when:'May – Dec 2023',role:'Software Developer Intern',flow:[['Review text','raw input'],['Preprocess','clean · tokenize'],['BERT model','summarization'],['Summaries','for teams'],['Chatbot','context-aware Q&A']],org:'Steel Authority of India Ltd (SAIL) · Ranchi',pts:['Built a BERT-based NLP review summarization system.','Developed a context-aware conversational chatbot.']}
 ];
-const cats={all:'All',live:'● Live',wip:'In progress',genai:'GenAI & NLP',ml:'ML models',bio:'Bioinformatics',data:'Data eng & automation',health:'Clinical & public health'};
+const cats={all:'All',live:'● Live',wip:'In progress',genai:'GenAI & NLP',ml:'ML models',cv:'Computer vision',bio:'Bioinformatics',data:'Data eng & automation',health:'Clinical & public health'};
 const projects=[
- {t:'Manufacturing Order-to-Schedule Automation',c:['data'],s:'live',stat:'~60 hrs/week of manual work removed',d:'End-to-end automation for a GMP manufacturing operation: validated intake, approval workflows, a constraint-based scheduler and live dashboards.',k:['Python','Constraint scheduling','Serverless','Workflow orchestration','BI dashboards'],more:['Structured system of record for production specifications feeding a validated intake application.','Event-driven orchestration with multi-stage approval routing.','Python scheduling engine, deployed serverless, enforcing equipment, shift and cleaning-cycle constraints.','Built at Zoetis; internal, so no public repo.']},
- {t:'FHIR Lab Results Pipeline',c:['data','health'],s:'live',stat:'Live on Azure · 31 automated tests · CI/CD',d:'ETL pipeline for FHIR R4 lab results: validates records, maps them to LOINC, standardises units and flags abnormal values, then serves them through a FastAPI service and dashboard.',k:['FHIR','Python','FastAPI','PostgreSQL','Docker','Azure','CI/CD','GitHub Actions','ETL pipelines'],link:GH+'fhir-rebuild',live:'https://fhir-api.agreeableforest-1cdb8680.northcentralus.azurecontainerapps.io/',more:['Validates every Observation; rejected records are stored with a reason rather than silently dropped.','Converts units to one standard per test (e.g. glucose mmol/L → mg/dL) while keeping the original values for lineage.','Idempotent loads with audited ETL runs; REST API, FHIR searchset output and a data-quality dashboard.','Run on the MIMIC-IV demo: 11,696 lab results for 100 de-identified ICU patients loaded.','CI on GitHub Actions (lint, tests on Postgres 16, Docker build, smoke test), deployed to Azure Container Apps with Azure PostgreSQL.','The demo scales to zero when idle, so the first load can take about 30 seconds.']},
+ {t:'Can AI Read Your Gut?',short:'Gut AI',c:['cv','ml','health'],s:'live',stat:'Live on Azure · ViT macro-F1 0.704 · polyp Dice 0.894',d:'AI across the digestive tract: endoscopy image classification (23 findings) and polyp segmentation plus a pill-camera video timeline, served as FHIR R4 reports from an ONNX service on Docker and Kubernetes.',k:['PyTorch','Computer vision','Vision Transformers (ViT)','U-Net segmentation','CNN / RNN','LightGBM','Grad-CAM','Model calibration','Model quantization','Distributed training (DDP)','ONNX Runtime','FastAPI','FHIR','Docker','Kubernetes','Azure','CI/CD'],live:'https://can-ai-read-your-gut.agreeableforest-1cdb8680.northcentralus.azurecontainerapps.io/',link:GH+'can-ai-read-your-gut',docsUrl:'https://debosmitasarkar2003.github.io/can-ai-read-your-gut/',extra:[['Results','https://github.com/DebosmitaSarkar2003/can-ai-read-your-gut/blob/main/RESULTS.md'],['Model card','https://github.com/DebosmitaSarkar2003/can-ai-read-your-gut/blob/main/MODEL_CARD.md'],['Models','https://huggingface.co/Debiii/can-ai-read-your-gut-models']],more:['Served ViT-B/16: macro-F1 0.704 (95% CI 0.663–0.736) and 89.8% accuracy across 23 endoscopy findings; ~18 points above a handcrafted LightGBM baseline, statistically tied with ResNet-50.','U-Net polyp segmentation: Dice 0.894, IoU 0.829. Temperature scaling cut calibration error (ECE) from 0.077 to 0.037.','Leakage audit: 19% of random-split test images had a near-duplicate in training; group-aware splits by perceptual hashing removed it (+1.8 macro-F1 points of inflation).','Honest negatives reported: the capsule frame model is weak (macro-F1 0.299 on 9 test videos), the LSTM timeline overfit and found 0 of 17 events, and models do not transfer between devices.','Engineering: int8 quantization shrank the ViT from 343 to 87 MB with 99.7% agreement; tuned data loading doubled throughput; 2-GPU DDP gave only 1.12× (data-bound).','Served from CPU-only ONNX Runtime via FastAPI as FHIR R4 DiagnosticReports on Docker/Kubernetes, deployed to Azure Container Apps. Every number in RESULTS.md is generated from real run outputs.','Research prototype — not a medical device. The demo scales to zero, so the first request can take 1–2 minutes.']},
+ {t:'FHIR Lab Results Pipeline',short:'FHIR Lab Pipeline',c:['data','health'],s:'live',stat:'Live on Azure · 31 automated tests · CI/CD',d:'ETL pipeline for FHIR R4 lab results: validates records, maps them to LOINC, standardises units and flags abnormal values, then serves them through a FastAPI service and dashboard.',k:['FHIR','Python','FastAPI','PostgreSQL','Docker','Azure','CI/CD','GitHub Actions','ETL pipelines'],link:GH+'fhir-rebuild',live:'https://fhir-api.agreeableforest-1cdb8680.northcentralus.azurecontainerapps.io/',docs:true,more:['Validates every Observation; rejected records are stored with a reason rather than silently dropped.','Converts units to one standard per test (e.g. glucose mmol/L → mg/dL) while keeping the original values for lineage.','Idempotent loads with audited ETL runs; REST API, FHIR searchset output and a data-quality dashboard.','Run on the MIMIC-IV demo: 11,696 lab results for 100 de-identified ICU patients loaded.','CI on GitHub Actions (lint, tests on Postgres 16, Docker build, smoke test), deployed to Azure Container Apps with Azure PostgreSQL.','The demo scales to zero when idle, so the first load can take about 30 seconds.']},
+ {t:'Is This Signature Real? — Survival Signature Validator',short:'Signature Validator',c:['bio','ml','health'],s:'live',stat:'Live on Hugging Face · runs fully in-browser',d:'Tests whether a survival or risk signature\'s reported C-index reflects real signal or just the search that produced it, and whether it beats clinical baseline features.',k:['Survival analysis (Cox)','Permutation testing','Nested cross-validation','Bootstrap','Statistical modeling','JavaScript','scikit-survival'],live:'https://huggingface.co/spaces/Debiii/signature-validator',link:GH+'bio-model-validation',more:['Headline case on 198 breast-cancer patients: reported C-index 0.769, but the same pipeline scores 0.702 on shuffled outcomes and 0.647 under nested CV — real signal (p = 0.004), yet not clearly better than ER status + tumour grade. Verdict: not adoptable on this evidence.','Upload a cohort CSV (follow-up time, event flag, features) or use the bundled breast-cancer gene-expression cohort (TRANSBIG, GSE7390).','Permutation null that re-runs the whole pipeline, feature selection included, on shuffled outcomes.','Nested cross-validation with Cox score-statistic screening and a ridge-penalised Cox model fit by Newton–Raphson.','Paired bootstrap of the C-index difference against baseline features such as ER status and tumour grade.','Returns a plain verdict: no real signal, real but not better than baseline, or real and beats baseline.','Written in JavaScript and checked against scikit-survival: C-index matches to four decimal places. No data leaves the browser.']},
+ {t:'Clinical Lab Agents',c:['genai','health'],s:'wip',stat:'Multi-agent AI · FHIR',d:'A multi-agent AI system built on top of my FHIR lab-results data, with specialised agents working over patient lab histories.',k:['Multi-agent systems','Agentic AI','LLMs','FHIR','Python']},
  {t:'Clinical Trial Eligibility Agent',c:['genai','health'],s:'wip',stat:'In progress',d:'Matching patients to trials with a fine-tuned model inside an agent, measured by a proper eval harness.',k:['QLoRA / LoRA fine-tuning','LangGraph','Agentic AI','LLMs','LLM evaluation','Python'],more:['QLoRA fine-tune of an open model on eligibility criteria.','LangGraph agent that reasons over criteria step by step.','Evaluation harness on the TREC 2021 Clinical Trials data.']},
- {t:'Easy Peasy Booking',c:['data'],s:'wip',stat:'In progress',d:'A friendly lab-scheduling app on Azure, inspired by my Zoetis scheduling prototype.',k:['Azure','Python','Scheduling'],more:['Takes the scheduling ideas from Zoetis into a general-purpose booking tool for labs.']},
+ {t:'Easy Peasy Booking',c:['data'],s:'wip',stat:'In progress',d:'A lab-scheduling and resource-booking app on Azure, built on constraint-based scheduling.',k:['Azure','Python','Scheduling'],more:['General-purpose booking for shared lab equipment and time slots, with conflict-free scheduling.']},
  {t:'Multimodal Epilepsy Prediction',c:['ml','health'],s:'pub',stat:'93.8% accuracy · AUC 0.967',d:'Late fusion of EEG spectral features and lifestyle biomarkers to flag seizure risk, explained with SHAP.',k:['XGBoost','SHAP / explainable AI','R','Time-series & signal (EEG)','Statistical modeling'],link:GH+'Multimodal-Epilepsy-Prediction-Using-EEG-and-Lifestyle-Data',more:['Three-state pre-ictal detection.','Lifestyle features carried about 43% of the predictive weight.','Started as a class project; became a DePaul CDM Research Symposium poster in 2026.']},
  {t:'Anti-Cancer Peptide Prediction',c:['ml','bio'],s:'pub',stat:'88.33% accuracy · ACP740 · ICICCT 2024',d:'A six-hidden-layer MLP that spots anti-cancer peptides from sequence alone.',k:['Python','Deep learning','mRMR','AAindex','Scikit-learn'],link:GH+'Anti-Cancer-Peptide-Prediction-Model-Major-Project-',more:['Binary profile features + AAindex physicochemical features.','mRMR / NAO feature selection.','Published at ICICCT 2024.']},
  {t:'Blood-Brain Barrier Peptide Prediction',c:['ml','bio'],s:'done',stat:'CNN–SVM hybrid',d:'Classifies peptides that can cross the blood-brain barrier, for targeted drug delivery research.',k:['CNN / RNN','Deep learning','Python','Drug discovery'],link:GH+'Blood-Brain-Barrier-Peptide-Prediction-Model'},
+ {t:'RNA-seq Differential Expression & Sequence ML',c:['bio','ml'],s:'done',stat:'Graded against simulated ground truth',d:'Two notebooks that check whether an analysis actually works: count-based differential expression with FDR control and power, and sequence-classification ML with leakage and subgroup checks.',k:['RNA-seq','DESeq2','Python','Scikit-learn','Statistical modeling'],link:GH+'bio-model-validation',more:['Median-of-ratios normalisation, DESeq2, FDR control, study design and power analysis.','Sequence featurisation, model comparison, subgroup evaluation, interpretation and dataset-leakage checks.','Both simulate their own data so results can be graded against a known truth.']},
  {t:'AI Hospital Management Chatbot',c:['genai','health'],s:'done',stat:'RAG on SRM hospital data',d:'Retrieval-augmented chatbot answering hospital questions with grounded, context-aware replies.',k:['RAG','LangChain','FAISS','Vector search','Embeddings','HuggingFace Transformers','LLMs','Streamlit'],link:GH+'AI-BASED-CHATBOT-MODEL-FOR-HOSPITAL-MANAGEMENT'},
  {t:'NexaScribe',c:['genai','health'],s:'done',stat:'NLP for clinical notes',d:'NLP tools that help turn clinical conversations into cleaner documentation.',k:['NLP','LLMs','Prompt engineering','Python']},
  {t:'DataFest 2025',c:['data','ml'],s:'done',stat:'7.6M-row dataset · Loyola Chicago',d:'ASA DataFest hackathon: EDA and visual storytelling on a mystery dataset against the clock.',k:['Python','Pandas','EDA','Jupyter'],link:GH+'DataFest-Hackathon-2025-Loyala'},
@@ -471,26 +554,28 @@ const projects=[
  {t:'Socioeconomic Drivers of the Opioid Crisis',c:['health'],s:'done',stat:'Regression study + paper',d:'Which socioeconomic factors move opioid outcomes? An R regression analysis with a written report.',k:['R','Regression','Public health'],link:GH+'Socioeconomic-Determinants-of-the-Opioid-Crisis'}
 ];
 const domains={
- 'Languages':['Python','R','SQL','Java','JavaScript','C++','DAX'],
- 'Generative AI & LLMs':['LLMs','RAG','LangChain','LangGraph','Agentic AI','QLoRA / LoRA fine-tuning','Prompt engineering','HuggingFace Transformers','OpenAI API','Embeddings','FAISS','Vector search','BERT','LLM evaluation'],
- 'Machine learning':['Scikit-learn','XGBoost','TensorFlow','Keras','PyTorch','SHAP / explainable AI','NLP','Deep learning','CNN / RNN','Time-series & signal (EEG)','Statistical modeling','A/B testing'],
- 'Cloud & DevOps':['Azure','AWS','AWS S3','AWS EC2','SageMaker','Redshift','GCP','Docker','Kubernetes','Terraform','CI/CD','GitHub Actions','Git','Linux','MLOps'],
+ 'Languages':['Python','R','SQL','SAS','Java','JavaScript','C++','DAX'],
+ 'Generative AI & LLMs':['LLMs','RAG','LangChain','LangGraph','Agentic AI','Multi-agent systems','QLoRA / LoRA fine-tuning','Prompt engineering','HuggingFace Transformers','OpenAI API','Embeddings','FAISS','Vector search','BERT','LLM evaluation'],
+ 'Machine learning':['Scikit-learn','XGBoost','TensorFlow','Keras','PyTorch','SHAP / explainable AI','NLP','Deep learning','CNN / RNN','Time-series & signal (EEG)','Statistical modeling','Computer vision','Vision Transformers (ViT)','U-Net segmentation','LightGBM','Grad-CAM','Model calibration','Model quantization','Distributed training (DDP)','Survival analysis (Cox)','Permutation testing','Nested cross-validation','Bootstrap','A/B testing'],
+ 'Cloud & DevOps':['Azure','ONNX Runtime','AWS','AWS S3','AWS EC2','SageMaker','Redshift','GCP','Docker','Kubernetes','Terraform','CI/CD','GitHub Actions','Git','Linux','MLOps'],
  'Data engineering':['Pandas','PySpark','ETL pipelines','Databricks','Snowflake','Airflow','Kafka','PostgreSQL','MongoDB','Data warehousing'],
  'Analytics & BI':['Power BI','Tableau','Excel','Streamlit'],
- 'Health & bio':['FHIR','HL7','Epic (EHR)','ICD / SNOMED / CPT','HIPAA','EEG','mRMR','AAindex'],
- 'Web':['React','Node.js','FastAPI','Django / Flask']
+ 'Health & bio':['RNA-seq','DESeq2','scikit-survival','FHIR','HL7','Epic (EHR)','ICD / SNOMED / CPT','HIPAA','EEG','mRMR','AAindex'],
+ 'Web & APIs':['FastAPI','React','Node.js','Django / Flask','C# / .NET']
 };
-const jobSkills={'Zoetis':['Python'],'DePaul Graduate Ambassador':['SQL','Python','Pandas','Power BI','Tableau','Excel'],'Taavie':['React','Node.js','FastAPI','Django / Flask','JavaScript','Python'],'SAIL':['NLP','BERT','Python']};
+const jobSkills={'Zoetis':['Python'],'DePaul Graduate Ambassador':['SQL','Python','Pandas','Power BI','Tableau','Excel'],'Taavie':['React','Node.js','FastAPI','Django / Flask','C# / .NET','JavaScript','Python'],'SAIL':['NLP','BERT','Python']};
 const coursework=['Agentic AI','Prompt engineering','OpenAI API','Keras','Terraform','Airflow','Kafka','MLOps','SageMaker','Redshift','AWS S3','AWS EC2','Data warehousing','Linux','Epic (EHR)','ICD / SNOMED / CPT','HIPAA','HL7','Java','C++','GCP','Kubernetes','Databricks','Snowflake','PostgreSQL','MongoDB','TensorFlow','PyTorch','AWS','Docker','DAX','LangGraph','QLoRA'];
 
 /* ---------- SECRETS ---------- */
-const SECRETS={terminal:'Opened the terminal',theme:'Flipped the lights',photo:'Said hi to the photo',dance:'Made the page dance',konami:'Entered the Konami code',explorer:'Visited every section'};
+const SECRETS={terminal:'Opened the terminal',theme:'Flipped the lights',photo:'Said hi to the photo',dance:'Made the page dance',konami:'Entered the Konami code',explorer:'Visited every section',match:'Ran the job-fit check',game:'Scored 60+ in Lab triage'};
+const TOTAL=Object.keys(SECRETS).length;
+const HINTS={terminal:'try the >_ button',theme:'there is a ◐ button up top',photo:'the photo likes attention',dance:'Kathak has a button',konami:'↑↑↓↓←→←→ B A',explorer:'scroll all the way down',match:'paste a job description under Skills',game:'play Lab triage in Beyond the code'};
 let found=store.get('ds-secrets',[]).filter(k=>SECRETS[k]);
 const toast=(m)=>{const t=$('#toast');t.textContent=m;t.classList.add('show');clearTimeout(toast.h);toast.h=setTimeout(()=>t.classList.remove('show'),2600)};
 const paintSec=()=>$('#secN').textContent=found.length;
-const discover=k=>{if(found.includes(k))return;found.push(k);store.set('ds-secrets',found);paintSec();toast(`🔓 Secret ${found.length}/6 — ${SECRETS[k]}`);if(found.length===6){setTimeout(()=>{toast('🎉 All 6 found! You clearly read things carefully. Hire-worthy trait. Email me?');confetti(260)},1200)}};
+const discover=k=>{if(found.includes(k))return;found.push(k);store.set('ds-secrets',found);paintSec();toast(`🔓 Secret ${found.length}/${TOTAL} — ${SECRETS[k]}`);if(found.length===TOTAL){setTimeout(()=>{toast(`🎉 All ${TOTAL} found! You clearly read things carefully. Hire-worthy trait. Email me?`);confetti(260)},1200)}};
 paintSec();
-$('#secrets').onclick=()=>{const left=Object.keys(SECRETS).filter(k=>!found.includes(k));toast(left.length?`Found: ${found.length}/6. Hint: ${['try the >_ button','there is a ◐ button up top','the photo likes attention','Kathak has a button','↑↑↓↓←→←→ B A','scroll all the way down'][Object.keys(SECRETS).indexOf(left[0])]}`:'All secrets found. Legend.')};
+$('#secrets').onclick=()=>{const left=Object.keys(SECRETS).filter(k=>!found.includes(k));toast(left.length?`Found: ${found.length}/${TOTAL}. Hint: ${HINTS[left[0]]}`:'All secrets found. Legend.')};
 
 /* ---------- CONFETTI ---------- */
 const cc=$('#confetti'),cx=cc.getContext('2d');let parts=[],craf=0;
@@ -529,7 +614,7 @@ function type(){const w=roles[ri];$('#typed').textContent=w.slice(0,ci);if(!del&
 if(reduce)$('#typed').textContent=roles[0];else type();
 
 /* ---------- COUNT UP ---------- */
-const counter=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;counter.unobserve(e.target);const el=e.target,to=+el.dataset.count,dec=+(el.dataset.dec||0),t0=performance.now(),dur=reduce?0:1400;(function f(t){const k=dur?Math.min(1,(t-t0)/dur):1,v=to*(1-Math.pow(1-k,3));el.textContent=(dec?v.toFixed(dec):Math.round(v))+(el.dataset.count==='13'&&k===1?'':'');if(k<1)requestAnimationFrame(f)})(t0)}),{threshold:.5});
+const counter=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;counter.unobserve(e.target);const el=e.target,to=+el.dataset.count,dec=+(el.dataset.dec||0),t0=performance.now(),dur=reduce?0:1400;(function f(t){const k=dur?Math.min(1,(t-t0)/dur):1,v=to*(1-Math.pow(1-k,3));el.textContent=(dec?v.toFixed(dec):Math.round(v))+'';if(k<1)requestAnimationFrame(f)})(t0)}),{threshold:.5});
 $$('[data-count]').forEach(el=>counter.observe(el));
 
 /* ---------- HELIX ---------- */
@@ -548,22 +633,42 @@ helix();
 /* ---------- PHOTO ---------- */
 let pc=0;$('#portrait').onclick=()=>{pc++;spin=12;discover('photo');const lines=['👋 Hi! Thanks for stopping by.','🧬 Spinning the helix for you.','☕ Okay, okay, I see you.','🩺 Vitals: excellent.'];toast(lines[(pc-1)%lines.length])};
 
+/* ---------- FUN BLOCKS FOR PEOPLE ROLES ---------- */
+const AMB=[['💬','Questions','First stop for prospective MS students, from "is this program for me?" to course advice.'],['🎤','Events','Info sessions and campus events for future students.'],['📊','Data','Inquiry, registration, event and survey data, cleaned in SQL/pandas and charted in Power BI/Tableau.'],['🧭','Mentoring','Guiding students through the Health Informatics curriculum.']];
+const QUIZ=[['7 × 8 = ?',['54','56','64'],1],['Which planet is closest to the Sun?',['Venus','Mercury','Mars'],1],['H₂O is better known as…',['Salt','Water','Oxygen'],1],['How many legs does an insect have?',['6','8','4'],0],['½ + ¼ = ?',['¾','⅖','⅙'],0],['Water boils at sea level at…',['90 °C','100 °C','120 °C'],1],['Which one is a prime number?',['9','15','13'],2],['What do plants need to make food?',['Sunlight & CO₂','Milk','Sand'],0]];
+function funHtml(t){
+ if(t==='ambassador')return `<div class="fun"><div class="funhd">tap a card to flip it</div><div class="flips">${AMB.map(([e,h,b])=>`<button class="flip" aria-pressed="false" aria-label="${esc(h)}: ${esc(b)}"><span class="fr"><i>${e}</i>${esc(h)}</span><span class="bk">${esc(b)}</span></button>`).join('')}</div></div>`;
+ if(t==='tutor')return `<div class="fun quiz" data-quiz><div class="funhd">pop quiz from the after-school table 🍎 — can you beat my students?</div><div class="qq"></div><div class="qopts"></div><div class="qfoot"><span class="qstars" aria-label="stars earned"></span><span class="qmsg" aria-live="polite"></span><button class="btn qnext" hidden>Next question →</button></div></div>`;
+ if(t==='convenor')return `<div class="fun rally" data-rally><div class="funhd">two years, one growing team</div><div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap"><button class="btn solid rbtn">Rally the volunteers</button><span class="rcount"><span class="rn">0</span><small>volunteers</small></span></div><div class="crowd" aria-hidden="true"></div><div class="trophy">🏆 🏆 Convenor Award — twice, for leading gender-equity workshops and campaigns.</div></div>`;
+ return ''}
 /* ---------- JOBS ---------- */
-const pipeSvg=`<div class="pipe" role="img" aria-label="Pipeline: data layer, order intake, orchestration, scheduler, analytics">${[['Data layer','system of record'],['Order intake','validated forms'],['Orchestration','event-driven'],['Scheduler','Python · serverless'],['Analytics','dashboards']].map(([n,t],i)=>`<div class="step"><b>${n}</b><span>${t}</span></div>${i<4?'<i class="arr" style="--d:'+i*.3+'s"></i>':''}`).join('')}</div>`;
-$('#jobs').innerHTML=jobs.map((j,i)=>`<details class="job reveal" ${i===0?'open':''}><summary><span class="when">${esc(j.when)}</span><div><h3>${esc(j.role)}${j.impact?`<span class="impact">${esc(j.impact)}</span>`:''}</h3><div class="org">${esc(j.org)}</div></div><span class="plus" aria-hidden="true">+</span></summary><div class="jobbody">${j.pipe?pipeSvg:''}<ul>${j.pts.map(p=>`<li>${esc(p)}</li>`).join('')}</ul></div></details>`).join('');
+const flowHtml=f=>`<div class="pipe" role="img" aria-label="${esc(f.map(x=>x[0]).join(' → '))}">${f.map(([n,t],i)=>`<div class="step"><b>${esc(n)}</b><span>${esc(t)}</span></div>${i<f.length-1?'<i class="arr" style="--d:'+i*.3+'s"></i>':''}`).join('')}</div>`;
+$('#jobs').innerHTML=jobs.map((j,i)=>`<details class="job reveal" ${i===0?'open':''}><summary><span class="when">${esc(j.when)}</span><div><h3>${esc(j.role)}${j.impact?`<span class="impact">${esc(j.impact)}</span>`:''}</h3><div class="org">${esc(j.org)}</div></div><span class="plus" aria-hidden="true">+</span></summary><div class="jobbody">${j.flow?flowHtml(j.flow):''}${j.fun?funHtml(j.fun):''}<ul>${j.pts.map(p=>`<li>${esc(p)}</li>`).join('')}</ul></div></details>`).join('');
+
+
+/* fun block handlers */
+$('#jobs').addEventListener('click',e=>{
+ const f=e.target.closest('.flip');if(f){f.classList.toggle('on');f.setAttribute('aria-pressed',f.classList.contains('on'));return}
+ const rb=e.target.closest('.rbtn');if(rb){rally(rb.closest('[data-rally]'));return}
+ const o=e.target.closest('.qopts button');if(o){answer(o);return}
+ const n=e.target.closest('.qnext');if(n){nextQ(n.closest('[data-quiz]'))}});
+function nextQ(q){let order=q._o;if(!order||!order.length){order=q._o=QUIZ.map((_,i)=>i).sort(()=>Math.random()-.5)}const [txt,opts,ans]=QUIZ[order.pop()];q._ans=ans;q._done=false;q.querySelector('.qq').textContent=txt;q.querySelector('.qopts').innerHTML=opts.map((o,i)=>`<button data-i="${i}">${esc(o)}</button>`).join('');q.querySelector('.qmsg').textContent='';q.querySelector('.qnext').hidden=true}
+function answer(b){const q=b.closest('[data-quiz]');if(q._done)return;q._done=true;const i=+b.dataset.i,ok=i===q._ans;q.querySelectorAll('.qopts button').forEach((x,k)=>{if(k===q._ans)x.classList.add('right');else if(x===b)x.classList.add('wrong')});q._stars=(q._stars||0)+(ok?1:0);q.querySelector('.qstars').textContent='⭐'.repeat(Math.min(q._stars,10));q.querySelector('.qmsg').textContent=ok?['Gold star!','Nailed it.','Teacher\'s pet energy.'][Math.random()*3|0]:'Close — the right one is highlighted.';q.querySelector('.qnext').hidden=false;if(ok&&q._stars===5){toast('⭐ 5 stars! You\'d ace after-school.');confetti(90)}}
+$$('[data-quiz]').forEach(nextQ);
+function rally(r){if(r._busy)return;r._busy=true;const crowd=r.querySelector('.crowd'),rn=r.querySelector('.rn'),tr=r.querySelector('.trophy');crowd.innerHTML='';tr.classList.remove('in');const cols=['var(--vio)','var(--mint)','var(--coral)'],N=52;for(let i=0;i<N;i++){const v=document.createElement('i');v.className='vol';v.style.color=cols[i%3];crowd.appendChild(v);setTimeout(()=>{v.classList.add('in');rn.textContent=i+1===N?'50+':i+1},reduce?0:i*45)}setTimeout(()=>{tr.classList.add('in');r.querySelector('.rbtn').textContent='Rally again';r._busy=false},reduce?0:N*45+300)}
 
 /* ---------- PROJECTS ---------- */
-const hue={genai:'var(--vio)',ml:'var(--mint)',bio:'var(--coral)',data:'var(--vio)',health:'var(--mint)'};
-function art(p,i){const c=hue[p.c[0]],c2=hue[p.c[1]||p.c[0]];let s='';if(p.c.includes('bio')){for(let k=0;k<22;k++){const x=k*16,y=60+Math.sin(k*.7+i)*28;s+=`<circle cx="${x}" cy="${y}" r="5" fill="${c}" opacity=".8"/><circle cx="${x}" cy="${120-y}" r="5" fill="${c2}" opacity=".6"/><line x1="${x}" y1="${y}" x2="${x}" y2="${120-y}" stroke="${c}" opacity=".25"/>`}}else if(p.c.includes('genai')){for(let k=0;k<14;k++){const x=(k*47+i*13)%340,y=(k*29+i*7)%110+5;s+=`<circle cx="${x}" cy="${y}" r="${3+k%4}" fill="${k%2?c:c2}" opacity=".7"/>`;if(k)s+=`<line x1="${x}" y1="${y}" x2="${((k-1)*47+i*13)%340}" y2="${((k-1)*29+i*7)%110+5}" stroke="${c}" opacity=".3"/>`}}else if(p.c[0]==='data'){for(let k=0;k<12;k++){const h=20+((k*37+i*11)%80);s+=`<rect x="${k*28+6}" y="${118-h}" width="18" height="${h}" rx="4" fill="${k%3?c:c2}" opacity="${.35+(k%4)*.15}"/>`}}else{let d='M0 60';for(let x=0;x<360;x+=60)d+=` L${x+20} 60 l5 -6 l5 6 l4 8 l5 -40 l5 50 l4 -12 l12 0`;s=`<path d="${d}" fill="none" stroke="${c}" stroke-width="2.5" opacity=".8"/><path d="${d}" transform="translate(0 30)" fill="none" stroke="${c2}" stroke-width="1.5" opacity=".3"/>`}return `<svg viewBox="0 0 340 120" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${s}</svg>`}
+const hue={cv:'var(--coral)',genai:'var(--vio)',ml:'var(--mint)',bio:'var(--coral)',data:'var(--vio)',health:'var(--mint)'};
+function art(p,i){const c=hue[p.c[0]],c2=hue[p.c[1]||p.c[0]];let s='';if(p.c.includes('cv')){for(let k=0;k<6;k++)s+=`<circle cx="170" cy="60" r="${12+k*16}" fill="none" stroke="${k%2?c:'var(--vio)'}" stroke-width="${k?1.5:3}" opacity="${.9-k*.13}"/>`;s+=`<rect x="120" y="28" width="58" height="40" rx="6" fill="none" stroke="var(--mint)" stroke-width="2" stroke-dasharray="5 4"/><circle cx="148" cy="48" r="9" fill="var(--mint)" opacity=".55"/>`}else if(p.c.includes('bio')){for(let k=0;k<22;k++){const x=k*16,y=60+Math.sin(k*.7+i)*28;s+=`<circle cx="${x}" cy="${y}" r="5" fill="${c}" opacity=".8"/><circle cx="${x}" cy="${120-y}" r="5" fill="${c2}" opacity=".6"/><line x1="${x}" y1="${y}" x2="${x}" y2="${120-y}" stroke="${c}" opacity=".25"/>`}}else if(p.c.includes('genai')){for(let k=0;k<14;k++){const x=(k*47+i*13)%340,y=(k*29+i*7)%110+5;s+=`<circle cx="${x}" cy="${y}" r="${3+k%4}" fill="${k%2?c:c2}" opacity=".7"/>`;if(k)s+=`<line x1="${x}" y1="${y}" x2="${((k-1)*47+i*13)%340}" y2="${((k-1)*29+i*7)%110+5}" stroke="${c}" opacity=".3"/>`}}else if(p.c[0]==='data'){for(let k=0;k<12;k++){const h=20+((k*37+i*11)%80);s+=`<rect x="${k*28+6}" y="${118-h}" width="18" height="${h}" rx="4" fill="${k%3?c:c2}" opacity="${.35+(k%4)*.15}"/>`}}else{let d='M0 60';for(let x=0;x<360;x+=60)d+=` L${x+20} 60 l5 -6 l5 6 l4 8 l5 -40 l5 50 l4 -12 l12 0`;s=`<path d="${d}" fill="none" stroke="${c}" stroke-width="2.5" opacity=".8"/><path d="${d}" transform="translate(0 30)" fill="none" stroke="${c2}" stroke-width="1.5" opacity=".3"/>`}return `<svg viewBox="0 0 340 120" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${s}</svg>`}
 const stLbl={live:['live','Live'],wip:['wip','In progress'],pub:['live','Published'],done:['','Done']};
 $('#filters').innerHTML=Object.entries(cats).map(([k,v])=>`<button class="chip ${k==='all'?'on':''}" data-f="${k}">${v}</button>`).join('');
-$('#livebar').innerHTML='Try it live:'+projects.filter(p=>p.live).map(p=>`<a href="${p.live}" target="_blank" rel="noopener"><i></i>${esc(p.t)} ↗</a><a href="${p.live}docs" target="_blank" rel="noopener"><i></i>API docs ↗</a>`).join('');
-$('#grid').innerHTML=projects.map((p,i)=>`<button class="card" data-i="${i}" data-c="${p.c.join(' ')}${p.live?' live':''}${p.s==='wip'?' wip':''}"><div class="art">${art(p,i)}<span class="status ${stLbl[p.s][0]}">${p.live?'● Live demo':stLbl[p.s][1]}</span></div><div class="cbody"><h3>${esc(p.t)}</h3><div class="stat">${esc(p.stat)}</div><p>${esc(p.d)}</p><div class="tags">${p.k.map(k=>`<span>${esc(k)}</span>`).join('')}</div></div></button>`).join('');
+$('#livebar').innerHTML='Try it live:'+projects.filter(p=>p.live).map(p=>`<a href="${p.live}" target="_blank" rel="noopener"><i></i>${esc(p.short||p.t)} ↗</a>${p.docs?`<a href="${p.live}docs" target="_blank" rel="noopener"><i></i>API docs ↗</a>`:''}`).join('');
+$('#grid').innerHTML=projects.map((p,i)=>`<button class="card" data-i="${i}" data-c="${p.c.join(' ')}${p.live?' live':''}${p.s==='wip'?' wip':''}"><div class="art">${art(p,i)}<span class="status ${stLbl[p.s][0]}">${p.live?'● Live demo':stLbl[p.s][1]}</span></div><div class="cbody"><h3>${esc(p.t)}</h3><div class="stat">${esc(p.stat)}</div><p>${esc(p.d)}</p><div class="tags">${p.k.slice(0,6).map(k=>`<span>${esc(k)}</span>`).join('')}${p.k.length>6?`<span>+${p.k.length-6} more</span>`:''}</div></div></button>`).join('');
 function filterTo(f){$$('.chip').forEach(c=>c.classList.toggle('on',c.dataset.f===f));$$('.card').forEach(c=>c.classList.toggle('hide',f!=='all'&&!c.dataset.c.split(' ').includes(f)))}
 $('#filters').addEventListener('click',e=>{const b=e.target.closest('.chip');if(b)filterTo(b.dataset.f)});
 $$('.card').forEach(c=>{if(!reduce){c.addEventListener('pointermove',e=>{if(e.pointerType!=='mouse')return;const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.transform=`rotateX(${-y*10}deg) rotateY(${x*12}deg) translateZ(6px)`});c.addEventListener('pointerleave',()=>c.style.transform='')}c.onclick=()=>openProject(+c.dataset.i)});
 let lastFocus=null;
-function openProject(i){const p=projects[i];lastFocus=document.activeElement;$('#sheet').innerHTML=`<button class="btn x" id="mClose" aria-label="Close">✕</button><span class="stat">${esc(stLbl[p.s][1])} · ${esc(p.stat)}</span><h3 id="mTitle">${esc(p.t)}</h3><p style="color:var(--ink2)">${esc(p.d)}</p>${p.more?`<ul>${p.more.map(m=>`<li>${esc(m)}</li>`).join('')}</ul>`:''}<div class="tags" style="margin:14px 0 18px">${p.k.map(k=>`<span>${esc(k)}</span>`).join('')}</div>${p.live?`<a class="btn solid" href="${p.live}" target="_blank" rel="noopener">Live demo ↗</a> `:''}${p.link?`<a class="btn ${p.live?'':'solid'}" href="${p.link}" target="_blank" rel="noopener">View on GitHub ↗</a>`:`<span class="mono" style="color:var(--ink3);font-size:13px">${p.s==='wip'?'Repo coming soon.':'No public repo.'}</span>`}`;$('#modal').classList.add('open');$('#mClose').focus();$('#mClose').onclick=closeModal}
+function openProject(i){const p=projects[i];lastFocus=document.activeElement;$('#sheet').innerHTML=`<button class="btn x" id="mClose" aria-label="Close">✕</button><span class="stat">${p.stat===stLbl[p.s][1]||/^Live/.test(p.stat)?esc(p.stat):esc(stLbl[p.s][1])+' · '+esc(p.stat)}</span><h3 id="mTitle">${esc(p.t)}</h3><p style="color:var(--ink2)">${esc(p.d)}</p>${p.more?`<ul>${p.more.map(m=>`<li>${esc(m)}</li>`).join('')}</ul>`:''}<div class="tags" style="margin:14px 0 18px">${p.k.map(k=>`<span>${esc(k)}</span>`).join('')}</div>${p.live?`<a class="btn solid" href="${p.live}" target="_blank" rel="noopener">Live demo ↗</a> `:''}${p.docsUrl?`<a class="btn" href="${p.docsUrl}" target="_blank" rel="noopener">Docs ↗</a> `:''}${(p.extra||[]).map(([l,u])=>`<a class="btn" href="${u}" target="_blank" rel="noopener">${esc(l)} ↗</a> `).join('')}${p.link?`<a class="btn ${p.live?'':'solid'}" href="${p.link}" target="_blank" rel="noopener">View on GitHub ↗</a>`:`<span class="mono" style="color:var(--ink3);font-size:13px">${p.s==='wip'?'Repo coming soon.':'No public repo.'}</span>`}`;$('#modal').classList.add('open');$('#mClose').focus();$('#mClose').onclick=closeModal}
 function closeModal(){$('#modal').classList.remove('open');if(lastFocus)lastFocus.focus()}
 $('#modal').addEventListener('click',e=>{if(e.target.id==='modal')closeModal()});
 
@@ -585,19 +690,24 @@ $('#danceBtn').onclick=dance;
 const kon=['ArrowUp','ArrowUp','ArrowDown','ArrowDown','ArrowLeft','ArrowRight','ArrowLeft','ArrowRight','b','a'];let kp=0;
 addEventListener('keydown',e=>{const k=e.key.length===1?e.key.toLowerCase():e.key;kp=k===kon[kp]?kp+1:(k===kon[0]?1:0);if(kp===kon.length){kp=0;discover('konami');confetti(200);toast('🕹️ Konami! +30 lives, +1 interview, hopefully.')}
  if(e.key==='`'&&document.activeElement!==$('#tin')){e.preventDefault();toggleTerm()}
- if(e.key==='Escape'){if($('#modal').classList.contains('open'))closeModal();else if($('#term').classList.contains('open'))toggleTerm(false)}});
+ if(e.key==='Escape'){if($('#gModal').classList.contains('open'))closeGame();else if($('#modal').classList.contains('open'))closeModal();else if($('#term').classList.contains('open'))toggleTerm(false)}});
 
 /* ---------- TERMINAL ---------- */
 const tout=$('#tout'),tin=$('#tin');let hist=[],hi=0,booted=false;
 const print=(h,cls='')=>{const d=document.createElement('div');if(cls)d.className=cls;d.innerHTML=h;tout.appendChild(d);tout.scrollTop=tout.scrollHeight};
 const go=id=>{toggleTerm(false);document.getElementById(id).scrollIntoView({behavior:reduce?'auto':'smooth'})};
 const CMDS={
- help:()=>print(`<span class="v">available commands</span>\n  whoami      the short version\n  projects    list what I've built\n  live        open live demos\n  open &lt;n&gt;    open project n\n  skills      my toolkit\n  work        jump to experience\n  contact     how to reach me\n  github | linkedin\n  theme       lights on/off\n  dance       you'll see\n  secrets     how many you've found\n  sudo hire debosmita\n  clear | exit`),
+ help:()=>print(`<span class="v">available commands</span>\n  whoami      the short version\n  projects    list what I've built\n  live        open live demos\n  open &lt;n&gt;    open project n\n  skills      my toolkit\n  work        jump to experience\n  contact     how to reach me\n  github | linkedin\n  match       job-fit checker\n  play        Lab triage game\n  fortune     data-science wisdom\n  snow        it's December\n  theme       lights on/off\n  dance       you'll see\n  secrets     how many you've found\n  sudo hire debosmita\n  clear | exit`),
  whoami:()=>print('Debosmita Sarkar — health informatics + data science.\nMS @ DePaul (Nov 2026) · ex-Zoetis data automation intern · Chicago.\nFocus: clinical data, ML, generative AI, cloud data engineering.'),
  projects:()=>print(projects.map((p,i)=>`  <span class="c">${String(i+1).padStart(2)}</span>  ${esc(p.t)} <span class="v">[${stLbl[p.s][1]}]</span>`).join('\n')+'\n\ntype <span class="c">open 5</span> to read one.'),
  open:a=>{const n=parseInt(a)-1;if(projects[n]){toggleTerm(false);openProject(n)}else print('usage: open &lt;1-'+projects.length+'&gt;','e')},
  skills:()=>print(Object.entries(domains).map(([d,l])=>`<span class="v">${esc(d)}</span>: ${esc(l.join(', '))}`).join('\n')),
  work:()=>go('work'),
+ match:()=>{go('fit');setTimeout(()=>$('#jd').focus(),600)},
+ play:()=>{toggleTerm(false);openGame()},
+ fortune:()=>print(FORTUNES[Math.random()*FORTUNES.length|0]),
+ snow:()=>print(toggleSnow()?'❄ let it snow. (type snow again to stop)':'snow stopped.'),
+ coffee:()=>print('☕ brewing… done. productivity +20%.'),
  live:()=>print(projects.filter(p=>p.live).map(p=>`<a href="${p.live}" target="_blank" rel="noopener" class="c">${esc(p.t)} ↗</a>`).join('\n')),
  ls:()=>print('about.md  work/  projects/  skills.json  secrets.txt  resume.pdf'),
  cat:a=>print(a==='secrets.txt'?'nice try 😄 — but there are 6. one of them is this terminal.':a==='about.md'?'see: whoami':a==='resume.pdf'?'binary file. email me and I\'ll send the real one → debosmita020803@gmail.com':'cat: '+esc(a||'')+': no such file',a?'':'e'),
@@ -606,7 +716,7 @@ const CMDS={
  linkedin:()=>print('<a href="https://www.linkedin.com/in/debosmita-sarkar-652632213/" target="_blank" rel="noopener" class="c">linkedin.com/in/debosmita-sarkar-652632213 ↗</a>'),
  theme:()=>{$('#themeBtn').click();print('lights toggled.')},
  dance:()=>{toggleTerm(false);dance()},
- secrets:()=>print(`found ${found.length}/6: `+(found.map(k=>SECRETS[k]).join(', ')||'none yet')),
+ secrets:()=>print(`found ${found.length}/${TOTAL}: `+(found.map(k=>SECRETS[k]).join(', ')||'none yet')),
  sudo:a=>{if(/hire/.test(a)){print('[sudo] password for recruiter: ********\n<span class="c">✔ access granted.</span> Excellent decision. Drafting the offer letter…\n→ debosmita020803@gmail.com');confetti(220)}else print('sudo: try "sudo hire debosmita"','e')},
  hire:()=>CMDS.sudo('hire'),
  clear:()=>{tout.innerHTML=''},
@@ -617,6 +727,61 @@ function run(line){print(`<span class="c">➜ ~</span> ${esc(line)}`);const [c,.
 function toggleTerm(force){const t=$('#term'),open=force===undefined?!t.classList.contains('open'):force;t.classList.toggle('open',open);if(open){discover('terminal');if(!booted){booted=true;print('<span class="v">debOS 2026.12</span> — welcome, curious human.\ntype <span class="c">help</span> to look around.')}setTimeout(()=>tin.focus(),50)}else $('#termBtn').focus()}
 $('#termBtn').onclick=()=>toggleTerm();$('#tClose').onclick=()=>toggleTerm(false);
 tin.addEventListener('keydown',e=>{if(e.key==='Enter'){const v=tin.value;if(v.trim()){hist.push(v);hi=hist.length}tin.value='';run(v)}else if(e.key==='ArrowUp'){if(hi>0){hi--;tin.value=hist[hi]}e.preventDefault()}else if(e.key==='ArrowDown'){hi=Math.min(hist.length,hi+1);tin.value=hist[hi]||''}else if(e.key==='Tab'){e.preventDefault();const m=Object.keys(CMDS).filter(k=>k.startsWith(tin.value));if(m.length===1)tin.value=m[0];else if(m.length)print(m.join('  '))}});
+
+
+/* ---------- NAME DECODE ---------- */
+const h1=$('#home h1'),NAME=h1.textContent;h1.setAttribute('aria-label',NAME);
+function decode(){if(reduce)return;clearInterval(decode.t);let f=0;const N=16;decode.t=setInterval(()=>{f++;h1.textContent=[...NAME].map((c,i)=>c===' '||i<f*NAME.length/N?c:'ACGT'[Math.random()*4|0]).join('');if(f>=N){clearInterval(decode.t);h1.textContent=NAME}},45)}
+decode();h1.addEventListener('mouseenter',decode);
+
+/* ---------- FORTUNES + SNOW ---------- */
+const FORTUNES=['There are 10 kinds of people: those who validate their pipelines, and those who get paged at 3 a.m.','I would tell you a FHIR joke, but you might not have the right resource type.','Overfitting: when your model remembers the training set better than I remember my passwords.','A p-value walks into a bar. The bartender says: "We don\'t serve your type unless you pre-register."','The null is not 0.5. It never was.','Correlation does not imply causation — but it does imply a follow-up meeting.'];
+const sc=$('#snow'),sx=sc.getContext('2d');let snowOn=false,flakes=[];
+function toggleSnow(){snowOn=!snowOn;if(snowOn){sc.width=innerWidth;sc.height=innerHeight;flakes=Array.from({length:reduce?0:90},()=>({x:Math.random()*innerWidth,y:Math.random()*innerHeight,r:Math.random()*2.6+.8,v:Math.random()*.8+.4,d:Math.random()*6}));requestAnimationFrame(snowLoop)}else sx.clearRect(0,0,sc.width,sc.height);return snowOn}
+function snowLoop(){if(!snowOn)return;sx.clearRect(0,0,sc.width,sc.height);sx.fillStyle='rgba(255,255,255,.85)';for(const f of flakes){f.y+=f.v;f.d+=.02;f.x+=Math.sin(f.d)*.4;if(f.y>sc.height){f.y=-5;f.x=Math.random()*sc.width}sx.beginPath();sx.arc(f.x,f.y,f.r,0,7);sx.fill()}requestAnimationFrame(snowLoop)}
+
+/* ---------- JOB-FIT CHECKER ---------- */
+const norm=t=>' '+t.toLowerCase().replace(/[^a-z0-9+#]+/g,' ').trim()+' ';
+const ALIAS={'LLMs':['llm','llms','large language model','large language models','generative ai','genai','gpt'],'RAG':['rag','retrieval augmented'],'Agentic AI':['agentic','ai agents','ai agent'],'Multi-agent systems':['multi agent'],'Scikit-learn':['scikit learn','sklearn','scikit'],'HuggingFace Transformers':['hugging face','huggingface','transformers'],'QLoRA / LoRA fine-tuning':['fine tuning','finetuning','fine tune','lora','qlora','peft'],'Prompt engineering':['prompt engineering','prompting'],'Epic (EHR)':['epic','ehr','emr','electronic health record','electronic health records','electronic medical record'],'ICD / SNOMED / CPT':['icd','icd 10','snomed','cpt','loinc'],'AWS':['aws','amazon web services'],'GCP':['gcp','google cloud'],'Azure':['azure'],'CI/CD':['ci cd','cicd','continuous integration','continuous delivery','continuous deployment','devops'],'Statistical modeling':['statistics','statistical','biostatistics','regression','hypothesis testing'],'Deep learning':['deep learning','neural network','neural networks'],'Computer vision':['computer vision','image analysis','medical imaging','imaging'],'NLP':['nlp','natural language processing','text mining'],'ETL pipelines':['etl','elt','data pipeline','data pipelines','pipelines'],'Data warehousing':['data warehouse','data warehousing'],'PySpark':['pyspark','spark'],'Power BI':['power bi','powerbi'],'MLOps':['mlops','model deployment','model monitoring'],'Survival analysis (Cox)':['survival analysis','cox','time to event'],'A/B testing':['a b testing','ab testing','a b test','experimentation','experimental design'],'Time-series & signal (EEG)':['time series','signal processing','eeg'],'SHAP / explainable AI':['shap','explainable','explainability','interpretability','xai'],'Model calibration':['calibration'],'Kubernetes':['kubernetes','k8s'],'Docker':['docker','containerization','containerized','containers'],'Git':['git','github','gitlab','version control'],'Linux':['linux','unix','bash','shell scripting'],'FastAPI':['fastapi','rest api','rest apis','restful','api development'],'Django / Flask':['django','flask'],'Node.js':['node js','nodejs'],'C# / .NET':['c#','asp net','dotnet','net core'],'SQL':['sql','t sql','mysql','sql server','pl sql'],'PostgreSQL':['postgresql','postgres'],'JavaScript':['javascript','js'],'XGBoost':['xgboost','gradient boosting'],'AWS S3':['s3'],'AWS EC2':['ec2'],'RNA-seq':['rna seq','rnaseq','transcriptomics','gene expression'],'Vision Transformers (ViT)':['vit','vision transformer','vision transformers'],'U-Net segmentation':['u net','unet','segmentation'],'Tableau':['tableau'],'Excel':['excel','spreadsheets'],'ONNX Runtime':['onnx'],'Embeddings':['embeddings','embedding'],'Vector search':['vector search','vector database','vector databases','vector db'],'OpenAI API':['openai'],'LLM evaluation':['llm evaluation','evals','model evaluation']};
+const DOMAIN={'Healthcare':['healthcare','health care','clinical','hospital','patient','patients','health'],'Life sciences & pharma':['pharma','pharmaceutical','biotech','life sciences','biopharma','drug discovery','biopharmaceutical'],'Bioinformatics':['bioinformatics','genomics','computational biology','omics','sequencing'],'Machine learning':['machine learning','ml','ai','artificial intelligence'],'Regulated / GMP':['gmp','gxp','regulated','fda','validation','compliance'],'Data visualization':['data visualization','dashboards','dashboard','visualization'],'Data engineering':['data engineering','data engineer','data modeling','data quality']};
+const OTHER=['scala','rust','ruby','php','swift','kotlin','golang','salesforce','looker','dbt','informatica','matlab','stata','spss','cuda','angular','vue','sharepoint','servicenow','workday','cobol'];
+const allSkills=Object.values(domains).flat();
+const kwOf=sk=>ALIAS[sk]||sk.split(' / ').map(x=>x.replace(/\(.*?\)/g,'').trim().toLowerCase()).filter(Boolean);
+function fitCheck(text){const T=norm(text);const has=k=>T.includes(norm(k));const hasR=/(^|[\s,(\/])R([\s,)\/.;]|$)/.test(text);const hitS=allSkills.filter(sk=>sk==='R'?hasR:kwOf(sk).some(has));const hitD=Object.keys(DOMAIN).filter(d=>DOMAIN[d].some(has));const miss=OTHER.filter(o=>has(o));return {hitS,hitD,miss}}
+function renderFit(){const text=$('#jd').value.trim();const out=$('#fitBody');if(text.length<40){out.innerHTML='<p class="muted">Paste a bit more of the job description — at least a few lines.</p>';return}
+ const {hitS,hitD,miss}=fitCheck(text);const n=hitS.length+hitD.length;if(n+miss.length<3){out.innerHTML='<p class="muted">I couldn\'t spot many technical requirements. Try pasting the full posting, including the qualifications.</p>';setRing(null);return}
+ const pct=Math.round(100*n/(n+miss.length*2.5));setRing(Math.max(0,Math.min(100,pct)));
+ const verdict=pct>=85?'Strong match':pct>=65?'Good match':'Partial match';
+ const proof=projects.map((p,i)=>({p,i,c:p.k.filter(k=>hitS.includes(k)).length})).filter(x=>x.c).sort((a,b)=>b.c-a.c).slice(0,4);
+ out.innerHTML=`<div class="verdict">${verdict}</div><p class="muted" style="margin:0">${hitS.length} skill${hitS.length===1?'':'s'} and ${hitD.length} domain area${hitD.length===1?'':'s'} line up.</p>
+ <div class="fitlbl">Matching skills</div><div class="mchips">${hitS.map(x=>`<span>${esc(x)}</span>`).join('')||'<span>—</span>'}</div>
+ ${hitD.length?`<div class="fitlbl">Domain</div><div class="mchips">${hitD.map(x=>`<span>${esc(x)}</span>`).join('')}</div>`:''}
+ ${proof.length?`<div class="fitlbl">Projects that prove it</div><div class="proof">${proof.map(x=>`<button data-pi="${x.i}">${esc(x.p.t)} <small>· ${x.c} match${x.c>1?'es':''}</small></button>`).join('')}</div>`:''}
+ ${miss.length?`<div class="fitlbl">Not in my toolkit yet — quick learner</div><div class="mchips gap">${miss.map(x=>`<span>${esc(x)}</span>`).join('')}</div>`:''}`;
+ discover('match')}
+function setRing(p){$('#fitPct').textContent=p==null?'–':p+'%';$('#ringFg').style.strokeDashoffset=p==null?327:327*(1-p/100)}
+$('#fitGo').onclick=renderFit;
+$('#fitSample').onclick=()=>{$('#jd').value='Data Scientist, Clinical AI\n\nWe are looking for a data scientist to build machine learning and generative AI solutions for healthcare. Requirements: Python and SQL; experience with PyTorch or scikit-learn; LLMs and RAG; working with EHR data and FHIR/HL7 standards; statistics and model evaluation; deploying models with Docker, CI/CD and Azure or AWS; building dashboards in Power BI or Tableau. Nice to have: Scala, bioinformatics or life sciences experience.';renderFit()};
+$('#fitBody').addEventListener('click',e=>{const b=e.target.closest('[data-pi]');if(b)openProject(+b.dataset.pi)});
+
+/* ---------- LAB TRIAGE GAME ---------- */
+const TESTS=[['Glucose','mg/dL',70,140,'2345-7',0],['Hemoglobin','g/dL',12,17,'718-7',1],['Potassium','mmol/L',3.5,5.1,'2823-3',1],['Creatinine','mg/dL',0.6,1.3,'2160-0',2],['HbA1c','%',4.5,6.4,'4548-4',1],['Cholesterol','mg/dL',140,240,'2093-3',0]];
+let G=null,best=+store.get('ds-hs',0)||0;const showBest=()=>$('#hs').textContent=best?`best: ${best}`:'';showBest();
+function makeRec(){const [n,u,lo,hi,code,dp]=TESTS[Math.random()*TESTS.length|0];let v=(lo*.8+Math.random()*(hi*1.25-lo*.8)).toFixed(dp),unit=u,lc=code,bad=null;const r=Math.random();
+ if(r<.5){const k=Math.random()*5|0;if(k===0){v='—';bad='missing value'}else if(k===1){unit='';bad='missing unit'}else if(k===2){v=(-Math.abs(+v)).toFixed(dp);bad='negative value'}else if(k===3){v=(+v*25).toFixed(dp);bad='impossible value'}else{lc=['0000-0','99999-9','???'][Math.random()*3|0];bad='unknown LOINC'}}
+ return {n,v,unit,lc,bad,pt:'pt-'+String(Math.random()*9000+1000|0)}}
+function openGame(){$('#gModal').classList.add('open');resetBoard();$('#gEnd').innerHTML='<button class="btn solid" id="gStart">Start</button>';$('#gStart').onclick=startGame;$('#gStart').focus()}
+function resetBoard(){$('#gBoard').innerHTML=Array.from({length:9},(_,i)=>`<div class="slot" data-s="${i}"></div>`).join('');['gScore','gCaught','gMissed'].forEach(id=>$('#'+id).textContent=0);$('#gTime').textContent=30}
+function closeGame(){endGame(true);$('#gModal').classList.remove('open');$('#playBtn').focus()}
+function startGame(){resetBoard();$('#gEnd').innerHTML='';G={score:0,caught:0,missed:0,wrong:0,t:30,live:true};G.tick=setInterval(()=>{G.t--;$('#gTime').textContent=G.t;if(G.t<=0)endGame()},1000);G.spawn=setInterval(spawn,700);spawn()}
+function upd(){$('#gScore').textContent=G.score;$('#gCaught').textContent=G.caught;$('#gMissed').textContent=G.missed}
+function spawn(){if(!G||!G.live)return;const empty=$$('#gBoard .slot').filter(x=>!x.firstChild);if(!empty.length)return;const slot=empty[Math.random()*empty.length|0],rec=makeRec(),life=2600;const b=document.createElement('button');b.className='rec';b.innerHTML=`<b>${rec.n}</b><span>${rec.v} ${rec.unit}</span><small>${rec.pt} · LOINC ${rec.lc}</small><i class="life" style="animation-duration:${life}ms"></i>`;
+ b.onclick=()=>{if(!G.live||b.dataset.done)return;b.dataset.done=1;if(rec.bad){G.score+=10;G.caught++;b.classList.add('ok');b.querySelector('small').textContent='✓ rejected: '+rec.bad}else{G.score=Math.max(0,G.score-5);G.wrong++;b.classList.add('bad');b.querySelector('small').textContent='✗ that one was valid'}upd();setTimeout(()=>b.remove(),450)};
+ slot.appendChild(b);setTimeout(()=>{if(!b.isConnected||b.dataset.done)return;if(rec.bad&&G&&G.live){G.score=Math.max(0,G.score-3);G.missed++;upd()}b.remove()},life)}
+function endGame(silent){if(!G)return;clearInterval(G.tick);clearInterval(G.spawn);const wasLive=G.live;G.live=false;if(silent||!wasLive)return;$$('#gBoard .rec').forEach(r=>r.remove());
+ if(G.score>best){best=G.score;store.set('ds-hs',best);showBest()}const msg=G.score>=100?'Pipeline-grade. You\'d pass my validation tests.':G.score>=60?'Solid triage — the database thanks you.':'A few bad records slipped through. Try again?';
+ $('#gEnd').innerHTML=`<p><b style="font:800 26px Syne,sans-serif;color:var(--ink)">${G.score} pts</b></p><p>${G.caught} caught · ${G.missed} missed · ${G.wrong} false alarms</p><p>${msg}</p><button class="btn solid" id="gStart">Play again</button>`;$('#gStart').onclick=startGame;if(G.score>=60){discover('game');confetti(160)}}
+$('#playBtn').onclick=openGame;$('#gClose').onclick=closeGame;$('#gModal').addEventListener('click',e=>{if(e.target.id==='gModal')closeGame()});
 
 /* ---------- CONTACT ---------- */
 const MAIL='debosmita020803@gmail.com';
